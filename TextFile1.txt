@@ -1,0 +1,23 @@
+added Entities in Entities project..
+added repositories(fetching logic from card and orders)in Repositories project..
+added authentication and also roles admin and user in services project..
+added login signup functionality added controller named AccountController  and its view..
+Added DI for IAuthentication and Database in configure folder..
+Added one link for sign up and in _Layout page..
+Run roject and could see sign up page with all fields..
+
+Implementing user Login
+accesed user details on home dashboard
+still we need to add now authn and authr , coz we can still access admin page from login url  
+UI work, added website logo and name in root level and all 3 of _Layoutcshtml,drag and drop image,,footer css,
+
+Admin would be responsible for Item listing CRUD,so added Itemcontroller.cs in Admin area
+Listing Item with file upload image upload 
+mvc.razor.RunTimeCompilation
+Tax logic written in services and 5% showed on index.cshtml, can be bring its value from DB as well 5,18,32
+written jquery logic for add cart, coz it needs to load async, written ajax calls in behind
+created TempData extension class and methods in Helper folder, so we can use tempdata generic for storing cart along with items when u try to assign cart with entire items we will get the error of serialization de
+install Razorpa nuget, key id,key secret, we can integrate multiple payment services paypal,razorpay etc, every class Library project can have its own model, can use this razor payment code for future projects
+
+
+
